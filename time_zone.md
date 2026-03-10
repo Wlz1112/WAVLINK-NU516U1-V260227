@@ -15,6 +15,7 @@ Although this vulnerability and CVE-2026-2565 both exist within the NTP setting 
 - **Affected Version:** WINSTAR_NU516U1-WO-A-2026-02-27-2fcf6ae-mt7628-squashfs-sysupgrade (Firmware Version: M16U1_V260227) **[Latest Version]**
 - **Vulnerability Type:** Stack-based Buffer Overflow (Incomplete Fix / Patch Bypass)
 - **Product Purpose:** USB Printer Server
+- **Firmware download address**: [https://docs.wavlink.xyz/Firmware/?category=USB+Printer+Server&model=all](https://docs.wavlink.xyz/Firmware/?category=USB+Printer+Server&model=WL-NU516U1-A)
 - **Vulnerability Entry Point:** `adm.cgi` component
 - **Default Login Password:** admin
 
